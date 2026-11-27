@@ -1,20 +1,20 @@
 # Publishing to Hangar
 
-Vault is published on Hangar as
-[`XuViGaN/Vault`](https://hangar.papermc.io/XuViGaN/Vault) under the `PAPER`
+VaultReborn is published on Hangar as
+[`XuViGaN/VaultReborn`](https://hangar.papermc.io/XuViGaN/VaultReborn) under the `PAPER`
 platform with the `SUPPORTS_FOLIA` tag. Folia is not a separate Hangar
-platform.
+platform. The jar still registers as `Vault`.
 
 ## One-time setup
 
-1. Create a Hangar API key scoped to the `Vault` project with the
+1. Create a Hangar API key scoped to the `VaultReborn` project with the
    `create_version` and `edit_page` permissions.
 2. In GitHub: **Settings → Secrets and variables → Actions → New repository
    secret**.
 3. Name it `HANGAR_API_TOKEN` and paste the key. Never commit the key.
 
 The current local key lives at
-`C:\Users\XuViGaN\.hangar\vault-publisher.key` (outside the repository) and
+`C:\Users\XuViGaN\.hangar\vaultreborn-publisher.key` (outside the repository) and
 expires on 2027-11-27. Rotate it before then and update the GitHub secret.
 
 ## Release
@@ -53,4 +53,4 @@ HANGAR_API_TOKEN=... DRY_RUN=1 ./scripts/publish-hangar.sh 1.7.4 Release
 ```
 
 The script picks `target/Vault-*.jar`, builds the `versionUpload` JSON, logs in
-with the API key, and calls `POST /api/v1/projects/XuViGaN/Vault/upload`.
+with the API key, and calls `POST /api/v1/projects/XuViGaN/VaultReborn/upload`.

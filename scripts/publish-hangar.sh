@@ -21,7 +21,7 @@ if [[ ! -f "$JAR" ]]; then
 fi
 
 : "${HANGAR_API_TOKEN:?HANGAR_API_TOKEN is required}"
-PROJECT="${HANGAR_PROJECT:-XuViGaN/Vault}"
+PROJECT="${HANGAR_PROJECT:-XuViGaN/VaultReborn}"
 BASE="https://hangar.papermc.io/api/v1"
 UA="Vault-Folia-CI/1.0"
 DESCRIPTION="${HANGAR_CHANGELOG:-Automated build of Vault ${VERSION}.}"

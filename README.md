@@ -1,4 +1,4 @@
-# Vault for Folia
+# VaultReborn
 
 ![build](https://github.com/xuviga/Vault-Folia/actions/workflows/build.yml/badge.svg)
 
@@ -6,16 +6,20 @@
 [![Paper 1.21+](https://img.shields.io/badge/Paper-1.21%2B-1f6feb)](https://papermc.io)
 [![Java 21+](https://img.shields.io/badge/Java-21%2B-orange)](https://adoptium.net)
 [![License LGPLv3](https://img.shields.io/badge/License-LGPLv3-blue)](LICENSE)
-[![Hangar](https://img.shields.io/badge/Hangar-Download-6f42c1?logo=papermc)](https://hangar.papermc.io/XuViGaN/Vault)
+[![Hangar](https://img.shields.io/badge/Hangar-Download-6f42c1?logo=papermc)](https://hangar.papermc.io/XuViGaN/VaultReborn)
 
-**Vault 1.7.3 ported to Folia.** Vault is the economy, permissions and chat
+**VaultReborn is Vault 1.7.3 ported to Folia.** Vault is the economy, permissions and chat
 API bridge that a lot of Minecraft plugins expect. It does not add money or
 groups itself — it connects your server plugins to providers such as
 EssentialsX, LuckPerms or an economy plugin.
 
+The jar still registers as `Vault`, so plugins with `depend: [Vault]` work
+unchanged. The Hangar project is named VaultReborn to avoid confusion with the
+original Vault.
+
 This is an unofficial fork and is not affiliated with the original Vault maintainers. For the original project use [MilkBowl/Vault](https://github.com/MilkBowl/Vault).
 
-**Download:** [Hangar](https://hangar.papermc.io/XuViGaN/Vault) · **Source:** [GitHub](https://github.com/xuviga/Vault-Folia)
+**Download:** [Hangar](https://hangar.papermc.io/XuViGaN/VaultReborn) · **Source:** [GitHub](https://github.com/xuviga/Vault-Folia)
 
 This fork keeps the original Vault API and adds Folia-safe scheduling.
 
@@ -31,7 +35,7 @@ and it uses the Bukkit scheduler in its update check. The fork:
 
 ## Install
 
-1. Download `Vault.jar` from [Hangar](https://hangar.papermc.io/XuViGaN/Vault)
+1. Download `Vault.jar` from [Hangar](https://hangar.papermc.io/XuViGaN/VaultReborn)
    (or build it) and put it in `plugins/`.
 2. Install a provider, for example [EssentialsX for Folia](https://github.com/xuviga/EssentialsX-Folia)
    for economy/permissions, or LuckPerms for permissions.

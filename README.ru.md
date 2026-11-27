@@ -1,4 +1,4 @@
-# Vault для Folia
+# VaultReborn
 
 ![build](https://github.com/xuviga/Vault-Folia/actions/workflows/build.yml/badge.svg)
 
@@ -6,16 +6,20 @@
 [![Paper 1.21+](https://img.shields.io/badge/Paper-1.21%2B-1f6feb)](https://papermc.io)
 [![Java 21+](https://img.shields.io/badge/Java-21%2B-orange)](https://adoptium.net)
 [![License LGPLv3](https://img.shields.io/badge/License-LGPLv3-blue)](LICENSE)
-[![Hangar](https://img.shields.io/badge/Hangar-Download-6f42c1?logo=papermc)](https://hangar.papermc.io/XuViGaN/Vault)
+[![Hangar](https://img.shields.io/badge/Hangar-Download-6f42c1?logo=papermc)](https://hangar.papermc.io/XuViGaN/VaultReborn)
 
-**Vault 1.7.3, портированный на Folia.** Vault — это мост API для экономики,
+**VaultReborn — Vault 1.7.3, портированный на Folia.** Vault — это мост API для экономики,
 прав и чата, который ожидают многие плагины. Сам он не добавляет деньги или
 группы, а связывает плагины с провайдерами: EssentialsX, LuckPerms, экономикой
 и т.п.
 
+Jar по-прежнему регистрируется как `Vault`, поэтому плагины с `depend: [Vault]`
+работают без изменений. Проект на Hangar называется VaultReborn, чтобы не
+путать его с оригинальным Vault.
+
 Это неофициальный форк, не связанный с авторами Vault. Оригинал — [MilkBowl/Vault](https://github.com/MilkBowl/Vault).
 
-**Скачать:** [Hangar](https://hangar.papermc.io/XuViGaN/Vault) · **Исходники:** [GitHub](https://github.com/xuviga/Vault-Folia)
+**Скачать:** [Hangar](https://hangar.papermc.io/XuViGaN/VaultReborn) · **Исходники:** [GitHub](https://github.com/xuviga/Vault-Folia)
 
 Этот форк сохраняет оригинальный API Vault и добавляет безопасный для Folia
 планировщик.
@@ -32,7 +36,7 @@
 
 ## Установка
 
-1. Скачай `Vault.jar` с [Hangar](https://hangar.papermc.io/XuViGaN/Vault)
+1. Скачай `Vault.jar` с [Hangar](https://hangar.papermc.io/XuViGaN/VaultReborn)
    (или собери сам) и положи в `plugins/`.
 2. Поставь провайдера: например,
    [EssentialsX для Folia](https://github.com/xuviga/EssentialsX-Folia)
