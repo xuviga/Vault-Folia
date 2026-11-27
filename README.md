@@ -12,6 +12,8 @@ API bridge that a lot of Minecraft plugins expect. It does not add money or
 groups itself — it connects your server plugins to providers such as
 EssentialsX, LuckPerms or an economy plugin.
 
+This is an unofficial fork and is not affiliated with the original Vault maintainers. For the original project use [MilkBowl/Vault](https://github.com/MilkBowl/Vault).
+
 This fork keeps the original Vault API and adds Folia-safe scheduling.
 
 ## Why this fork exists
