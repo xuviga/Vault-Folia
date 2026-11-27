@@ -6,6 +6,7 @@
 [![Paper 1.21+](https://img.shields.io/badge/Paper-1.21%2B-1f6feb)](https://papermc.io)
 [![Java 21+](https://img.shields.io/badge/Java-21%2B-orange)](https://adoptium.net)
 [![License LGPLv3](https://img.shields.io/badge/License-LGPLv3-blue)](LICENSE)
+[![Hangar](https://img.shields.io/badge/Hangar-Download-6f42c1?logo=papermc)](https://hangar.papermc.io/XuViGaN/Vault)
 
 **Vault 1.7.3, портированный на Folia.** Vault — это мост API для экономики,
 прав и чата, который ожидают многие плагины. Сам он не добавляет деньги или
@@ -13,6 +14,8 @@
 и т.п.
 
 Это неофициальный форк, не связанный с авторами Vault. Оригинал — [MilkBowl/Vault](https://github.com/MilkBowl/Vault).
+
+**Скачать:** [Hangar](https://hangar.papermc.io/XuViGaN/Vault) · **Исходники:** [GitHub](https://github.com/xuviga/Vault-Folia)
 
 Этот форк сохраняет оригинальный API Vault и добавляет безопасный для Folia
 планировщик.
@@ -29,7 +32,8 @@
 
 ## Установка
 
-1. Положи `Vault.jar` в `plugins/`.
+1. Скачай `Vault.jar` с [Hangar](https://hangar.papermc.io/XuViGaN/Vault)
+   (или собери сам) и положи в `plugins/`.
 2. Поставь провайдера: например,
    [EssentialsX для Folia](https://github.com/xuviga/EssentialsX-Folia)
    (экономика/права) или LuckPerms (права).
@@ -64,6 +68,9 @@ mvn -B clean package
 
 Нужны JDK 25 и Maven 3.9+ (сам jar собирается под Java 21). Подробнее —
 [docs/BUILDING.md](docs/BUILDING.md).
+
+Релизы публикуются на Hangar через `.github/workflows/publish.yml` — см.
+[docs/PUBLISHING.md](docs/PUBLISHING.md).
 
 ## Особенности Folia
 

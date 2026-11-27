@@ -6,6 +6,7 @@
 [![Paper 1.21+](https://img.shields.io/badge/Paper-1.21%2B-1f6feb)](https://papermc.io)
 [![Java 21+](https://img.shields.io/badge/Java-21%2B-orange)](https://adoptium.net)
 [![License LGPLv3](https://img.shields.io/badge/License-LGPLv3-blue)](LICENSE)
+[![Hangar](https://img.shields.io/badge/Hangar-Download-6f42c1?logo=papermc)](https://hangar.papermc.io/XuViGaN/Vault)
 
 **Vault 1.7.3 ported to Folia.** Vault is the economy, permissions and chat
 API bridge that a lot of Minecraft plugins expect. It does not add money or
@@ -13,6 +14,8 @@ groups itself — it connects your server plugins to providers such as
 EssentialsX, LuckPerms or an economy plugin.
 
 This is an unofficial fork and is not affiliated with the original Vault maintainers. For the original project use [MilkBowl/Vault](https://github.com/MilkBowl/Vault).
+
+**Download:** [Hangar](https://hangar.papermc.io/XuViGaN/Vault) · **Source:** [GitHub](https://github.com/xuviga/Vault-Folia)
 
 This fork keeps the original Vault API and adds Folia-safe scheduling.
 
@@ -28,7 +31,8 @@ and it uses the Bukkit scheduler in its update check. The fork:
 
 ## Install
 
-1. Put `Vault.jar` in `plugins/`.
+1. Download `Vault.jar` from [Hangar](https://hangar.papermc.io/XuViGaN/Vault)
+   (or build it) and put it in `plugins/`.
 2. Install a provider, for example [EssentialsX for Folia](https://github.com/xuviga/EssentialsX-Folia)
    for economy/permissions, or LuckPerms for permissions.
 3. Restart the server.
@@ -62,6 +66,9 @@ mvn -B clean package
 
 Requires JDK 25 and Maven 3.9+ (the jar itself targets Java 21). More details in
 [docs/BUILDING.md](docs/BUILDING.md).
+
+Releases are published to Hangar by `.github/workflows/publish.yml` — see
+[docs/PUBLISHING.md](docs/PUBLISHING.md).
 
 ## Folia notes
 
